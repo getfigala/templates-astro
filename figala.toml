@@ -1,0 +1,10 @@
+# Astro with server rendering (@astrojs/node, standalone) on Figala. Every push deploys.
+"$schema" = "https://figala.dev/schema/figala.json"
+
+[services.web]
+primary = true
+start = "node ./dist/server/entry.mjs"
+health = "/health"
+
+[services.web.env]
+HOST = "0.0.0.0"

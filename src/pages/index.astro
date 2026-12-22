@@ -1,0 +1,17 @@
+---
+const renderedAt = new Date().toISOString();
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro on Figala</title>
+	</head>
+	<body style="font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px">
+		<h1>Astro on Figala</h1>
+		<p>Rendered on the server at {renderedAt}.</p>
+		<p>Edit <code>src/pages/index.astro</code> and push: every push deploys.</p>
+	</body>
+</html>
